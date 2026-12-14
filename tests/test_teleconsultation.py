@@ -75,3 +75,5 @@ def test_boundary_exactly_20_minutes_is_allowed(
     c.complete(boundary_end)
     assert c.ended_at == boundary_end
     assert c.duration_minutes(boundary_end) == pytest.approx(20.0)
+
+# Unit tests for Teleconsultation module (variant 16)
